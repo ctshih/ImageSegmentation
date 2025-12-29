@@ -1,0 +1,59 @@
+[Necessary]
+Image_File_Name=Cha-F-000061_gfp.am
+Segment_Size_Threshold=10000
+
+[Optional]
+Intensity_Threshold=250
+Calculate_Surface_Area=NO
+Output_Info_Only=NO
+Change_Bounding_Box=YES
+Output_Boundary_Field=NO
+Save_Available_Segments_Into_One_File=NO
+
+
+;***** End of file ****************************************************
+;
+;Note:
+;
+; 1. "[Necessary]" means these items must exist in this input file. And data
+;    for these items must be provided, they might be file name, setting,
+;    values, ... etc.
+; 2. "[Optional]" means these items may exist or not depending on the demand.
+;    If some of these items are missing, then the default setting will be
+;    used in the program.
+;
+;----------------------------------------------------------------------
+;
+;Description:
+;
+;----- [Necessary] ---------------------------------------
+;
+; Image_File_Name=***** -> "*****" is the image file name.
+;                          Note: the file name CAN NOT contain any "space".
+;
+; Segment_Size_Threshold=... -> segment size threshold.
+;
+;
+;----- [Optional] ----------------------------------------
+;
+; Intensity_Threshold=... -> intensity threshold.
+;
+; Output_Info_Only=... -> "YES" or "NO", output segment information only or
+;                         not.
+;
+; Calculate_Surface_Area =... -> "YES" or "NO", calculate surface area or
+;                                not.
+;
+; Change_Bounding_Box=... -> "YES" or "NO",  change bounding box or not. If
+;                            the setting is "NO", then use the original one.
+;
+; Output_Boundary_Field=... -> "YES" or "NO", output boundary filed or not.
+;
+; Save_Available_Segments_Into_One_File=... -> "YES" or "NO", save all
+;                                              available segments into one
+;                                              AM(A) file.
+;
+;
+; Nan-yow Chen @ 20150325
+;
+;
